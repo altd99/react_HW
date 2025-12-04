@@ -1,0 +1,29 @@
+.content {
+    padding: 40px;
+    background: #f3f3f3;
+    min-height: 350px;
+    height: 730px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-direction: column;
+
+}
+
+.content__logo {
+    width: 600px;
+    height: 350px;
+}
+  
+.content__title {
+    font-size: 28px;
+    margin-bottom: 16px;
+}
+  
+
+.content__text {
+    font-size: 17px;
+    line-height: 1.5;
+    max-width: 600px;
+}

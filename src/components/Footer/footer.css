@@ -1,0 +1,30 @@
+.footer {
+    background: #063506;
+    color: #fff;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+
+}
+  
+.footer__section {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: center;
+
+} 
+  
+.footer__link {
+    color: #cfcfcf;
+    text-decoration: none;
+    transition: 0.25s;
+    
+}
+  
+.footer__link:hover {
+    color: #fff;
+    text-decoration: none;
+    transition: 0.25s;
+}
+  
